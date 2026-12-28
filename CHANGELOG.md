@@ -1,3 +1,5 @@
+## [3.18.5](https://github.com/simiancraft/chromonym/compare/v3.18.4...v3.18.5) (2026-12-28)
+
 ## [3.18.4](https://github.com/simiancraft/chromonym/compare/v3.18.3...v3.18.4) (2026-12-28)
 
 ## [3.18.3](https://github.com/simiancraft/chromonym/compare/v3.18.2...v3.18.3) (2026-12-14)
